@@ -1,0 +1,14 @@
+<root>
+  <resheader>
+    <data name="resheader_name" xml:space="preserve">
+      <value>Your resheader value here</value>
+    </data>
+    <data name="resheader_version" xml:space="preserve">
+      <value>1.0</value>
+    </data>
+    <data name="resheader_description" xml:space="preserve">
+      <value>Updated resource header description</value>
+    </data>
+  </resheader>
+  <!-- Add your other resx entries here -->
+</root>
